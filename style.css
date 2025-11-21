@@ -1,0 +1,58 @@
+:root {
+  --main-color: #070F2B;
+  --accent-color: #1B1A55;
+  --highlight-color: #535C91;
+  --light-color: #9290C3;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  height: 100vh;
+  background-color: var(--main-color);
+}
+
+.sidebar {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 100vh;
+  width: clamp(150px, 20vw, 200px);
+  background-color: var(--accent-color);
+  box-shadow: 10px 0px 10px rgba(0, 0, 0, 0.15);
+}
+
+.server {
+  height: 100px;
+  width: 100px;
+  background-color: var(--highlight-color);
+  border-radius: 50%;
+  transition: 0.25s ease-in-out;
+}
+
+.server:hover {
+  cursor: pointer;
+  border-radius: 40%;
+  background-color: #a3a1d9;
+}
+
+.message-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.message1, .message2 {
+  outline: 1px solid white;
+  height: 100px;
+  width: 40%;
+}
